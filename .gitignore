@@ -1,0 +1,5 @@
+*.gz
+*.sql
+*.log
+.env
+.my.cnf
